@@ -37,3 +37,9 @@ pyhamtools>=0.12.0
 pycountry>=26.2.16
 dotenv>=0.9.9
 
+
+
+xhtml2pdf>=0.2.16
+
+
+reportlab>=4.0.0

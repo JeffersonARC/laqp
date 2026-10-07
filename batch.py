@@ -7,7 +7,7 @@ Batch Control program to process ALL the logs in the incoming directory
 from database import save_result
 from cross_check import cross_check_all_logs
 from generate_rankings import generate_rankings
-from generate_final_report import generate_final_report_html
+from pdf_final_report import generate_final_report_pdf
 
 def main(contest_year: str):
     import sys
@@ -61,7 +61,7 @@ def main(contest_year: str):
     generate_rankings(contest_year)
 
     # generate_final_report_html(contest_year)
-    generate_final_report_html(contest_year)
+    generate_final_report_pdf(contest_year)
     
     print()
     print("=" * 60)

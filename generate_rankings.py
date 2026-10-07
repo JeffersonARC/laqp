@@ -32,7 +32,7 @@ def generate_rankings(year: str):
     print()
     
     # Generate leaderboards (automatically saves rankings)
-    sections = generate_leaderboards(year, LEADERBOARDS, RANKINGS, save_rankings=True)
+    sections = generate_leaderboards(year, LEADERBOARDS, RANKINGS, False)
     
     # Print summary
     total_tables = 0

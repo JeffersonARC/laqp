@@ -36,22 +36,15 @@
             "console": "integratedTerminal",
             "python": "${workspaceFolder}/venv/bin/python"
         },
-                {
+
+        {
             "name": "WIN Batch app",
             "type": "debugpy",
             "request": "launch",
             "program": "batch.py",
             "console": "integratedTerminal",
-            "python": "${workspaceFolder}/venv/Scripts/python"
-        },
-        {
-            "name": "WIN Final Report (batch)",
-            "type": "debugpy",
-            "request": "launch",
-            "program": "final_report.py",
-            "console": "integratedTerminal",
-            "python": "${workspaceFolder}/venv/Scripts/python"
-        },        
+            "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+        },     
         {
             "name": "Web app",
             "type": "debugpy",
